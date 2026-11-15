@@ -29,33 +29,26 @@ Tags:
 - llm
 - programming
 ReleaseNotes: |-
-  Task Duration and Credit Usage Insights, Model Switching for Plan Execution
-
+  Chat Tabs Now Display Running Status
   Features
-  - View task duration and usage after completion: Check execution time, credit usage, and other details when a task finishes to better understand its execution and cost.
-  - Switch execution models in Plan mode: Once a plan is generated, choose a different model for execution based on your task needs. Select the right model for each stage to balance quality and cost.
-  - Manage settings and configuration with qoder-ide-helper: Use /qoder-ide-helper for product guidance, adjust response language, session preferences, and other common settings, and manage rules, commands, and plugins.
-  - Enterprise administrators can disable Full Access mode: Administrators can disable Full Access mode for all members through the admin console, strengthening organization-wide permission controls.
-  - New “Keep this device awake” toggle in Settings: Keep your device awake to prevent sleep from interrupting long-running tasks, without adjusting system settings separately.
-
+  - Chat status at a glance: View Chat status directly in tabs to track task progress and step in when needed.
+  - Keyboard shortcuts for switching Chat tabs: Use keyboard shortcuts to switch between tabs to the left and right, making it easier to navigate and manage multiple tasks.
+  - Access the website from the IDE without signing in again: When opening website pages from the IDE, reuse your existing client sign-in state to avoid repeated authentication.
+  - Separate local and remote plugin installation: Plugins installed in WSL/SSH remote windows stay in the remote environment, while those installed in local windows stay locally, preventing confusion about installation locations.
+  - New “Open Browser” option: Open the browser with one click from the IDE’s “More Actions” menu for convenient access to external pages.
+  - More complete enterprise usage information: The usage panel now displays an Enterprise label and the quota refresh cycle, making it easier to understand your current plan and quota refresh schedule.
   Improvements
-  - Tool reasoning and execution details automatically collapse while running, reducing clutter in the conversation and making it easier to stay focused.
-  - Model switches now provide immediate feedback, so you can confirm whether the change has taken effect.
-  - Clear quota information and next steps are shown when a promotional model reaches its daily limit.
-  - The number of files Agent automatically opens at once is now limited by default to reduce stability issues caused by too many tabs. You can adjust or disable the limit as needed.
-  - Estimated credit usage is shown before the first Wiki generation or a full regeneration for large repositories, helping you assess the cost in advance.
-  - Improved performance when handling large code changes, many open tabs, and long conversations to reduce UI freezes.
-  - Optimized WSL terminal profile detection to reduce UI freezes and improve responsiveness.
-
+  - Improved prompts and interaction feedback when retrying failed operations. You can now switch models before retrying, and the retry will run with the newly selected model.
+  - Quickly click to preview .md files in the conversation stream for a better Markdown reading experience.
+  - Optimized code search in Auto mode to reduce unnecessary searches and improve task execution efficiency.
+  - Optimized the editor opening process to reduce interface lag and make opening files smoother.
+  - Optimized historical Chat restoration on Windows to reduce waiting time.
+  - Improved retry and recovery mechanisms to reduce stalled tasks after errors and enhance Agent stability.
+  - Improved configuration saving and synchronization reliability, reducing issues such as settings being overwritten or plugin toggle states being lost when working across multiple windows.
   Fixes
-  - Fixed repeated sign-ins during startup recovery in the enterprise edition.
-  - Fixed duplicate server launches and connection recovery failures after WSL extension host restarts.
-  - Fixed SSH host exits being incorrectly reported as permanent failures.
-  - Fixed pending clarification questions being incorrectly canceled after an SSH session reconnects following a screen lock.
-  - Fixed duplicate enterprise Hook registration and repeated SessionStart events.
-  - Fixed resource leaks in language services, paste and drag-and-drop editing, Notebooks, comments, Timeline, Output, QuickPick, and other modules.
-  - Fixed file handle exhaustion on macOS to improve connection stability.
-  - Fixed pagination issues in conversation history to improve conversation loading efficiency.
+  - Fixed issues where sign-in state and workspace trust could be lost after a restart, and Chat history could fail to restore.
+  - Fixed an issue where certain environment variables caused the Chat panel to remain stuck on “Connecting”.
+  - Fixed an issue where the terminal repeatedly restarted automatically after failing to launch.
 ReleaseNotesUrl: https://qoder.com/changelog
 PurchaseUrl: https://qoder.com/pricing
 Documentations:
